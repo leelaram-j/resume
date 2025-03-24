@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<</Title (John Doe - Resume)
+/Producer (Replit AI)
+/CreationDate (D:20230924000000+00'00')>>
+endobj
+2 0 obj
+<</Type /Catalog /Pages 3 0 R>>
+endobj
+3 0 obj
+<</Type /Pages /Kids [4 0 R] /Count 1>>
+endobj
+4 0 obj
+<</Type /Page /Parent 3 0 R /Resources <</Font <</F1 5 0 R>>>> /MediaBox [0 0 612 792] /Contents 6 0 R>>
+endobj
+5 0 obj
+<</Type /Font /Subtype /Type1 /BaseFont /Helvetica>>
+endobj
+6 0 obj
+<</Length 1234>>stream
+1 0 0 1 50 700 cm
+BT /F1 24 Tf 0 0 Td (John Doe) Tj ET
+BT /F1 16 Tf 0 -30 Td (Frontend Developer) Tj ET
+BT /F1 12 Tf 0 -25 Td (Email: john.doe@example.com | Phone: +1 (555) 123-4567) Tj ET
+BT /F1 12 Tf 0 -15 Td (Location: San Francisco, California) Tj ET
+BT /F1 12 Tf 0 -15 Td (LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe) Tj ET
+
+BT /F1 16 Tf 0 -35 Td (Professional Experience) Tj ET
+BT /F1 14 Tf 0 -25 Td (Senior Frontend Developer - TechCorp Inc.) Tj ET
+BT /F1 12 Tf 0 -20 Td (2020 - Present) Tj ET
+BT /F1 12 Tf 0 -20 Td (- Led frontend development for multiple projects) Tj ET
+BT /F1 12 Tf 0 -15 Td (- Architected responsive and accessible web applications) Tj ET
+BT /F1 12 Tf 0 -15 Td (- Technologies: React, TypeScript, Tailwind CSS, Redux) Tj ET
+
+BT /F1 14 Tf 0 -25 Td (Frontend Developer - WebSolutions LLC) Tj ET
+BT /F1 12 Tf 0 -20 Td (2018 - 2020) Tj ET
+BT /F1 12 Tf 0 -15 Td (- Developed and maintained client-facing web applications) Tj ET
+BT /F1 12 Tf 0 -15 Td (- Collaborated with designers and backend teams) Tj ET
+BT /F1 12 Tf 0 -15 Td (- Technologies: JavaScript, Vue.js, SCSS, RESTful APIs) Tj ET
+
+BT /F1 16 Tf 0 -35 Td (Education) Tj ET
+BT /F1 14 Tf 0 -25 Td (Bachelor of Science in Computer Science) Tj ET
+BT /F1 12 Tf 0 -20 Td (University of Technology, 2012 - 2016) Tj ET
+BT /F1 12 Tf 0 -15 Td (Graduated with honors. Completed thesis on responsive web application architectures.) Tj ET
+
+BT /F1 16 Tf 0 -35 Td (Skills) Tj ET
+BT /F1 12 Tf 0 -20 Td (Frontend: React, TypeScript, CSS/SCSS, Vue.js) Tj ET
+BT /F1 12 Tf 0 -15 Td (Supporting: Node.js, Git/GitHub, UI/UX Design, CI/CD) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f
+0000000009 00000 n
+0000000112 00000 n
+0000000160 00000 n
+0000000215 00000 n
+0000000331 00000 n
+0000000398 00000 n
+trailer
+<</Size 7 /Root 2 0 R /Info 1 0 R>>
+startxref
+1682
+%%EOF
