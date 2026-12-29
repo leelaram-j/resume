@@ -15,7 +15,7 @@ export default defineConfig({
     },
   },
   root: path.resolve(__dirname, "client"),
-  base: "/",
+  base: process.env.GITHUB_PAGES === "true" ? "/resume/" : "/",
   build: {
     outDir: path.resolve(__dirname, "dist"),
     emptyOutDir: true,
