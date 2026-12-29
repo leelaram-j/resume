@@ -2,7 +2,7 @@ export interface Experience {
   title: string;
   company: string;
   period: string;
-  description: string;
+  description: string[];
   skills: string[];
   icon: string;
 }
@@ -37,8 +37,6 @@ export interface ContactInfo {
   socialLinks: {
     linkedin: string;
     github: string;
-    twitter: string;
-    instagram: string;
   };
 }
 

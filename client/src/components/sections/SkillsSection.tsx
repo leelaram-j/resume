@@ -1,9 +1,10 @@
 import React, { useEffect, useRef, useState } from "react";
 import { frontendSkills, supportingSkills } from "@/lib/constants";
+import { theme } from "@/lib/theme";
 import { motion } from "framer-motion";
 
-const SkillBar: React.FC<{ name: string; level: string; percentage: number; color: string; delay: number }> = ({ 
-  name, level, percentage, color, delay 
+const SkillBar: React.FC<{ name: string; level: string; percentage: number; color: string; delay: number }> = ({
+  name, level, percentage, color, delay
 }) => {
   const [isVisible, setIsVisible] = useState(false);
   const skillRef = useRef<HTMLDivElement>(null);
@@ -18,16 +19,8 @@ const SkillBar: React.FC<{ name: string; level: string; percentage: number; colo
       },
       { threshold: 0.2 }
     );
-
-    if (skillRef.current) {
-      observer.observe(skillRef.current);
-    }
-
-    return () => {
-      if (skillRef.current) {
-        observer.unobserve(skillRef.current);
-      }
-    };
+    if (skillRef.current) observer.observe(skillRef.current);
+    return () => { if (skillRef.current) observer.unobserve(skillRef.current); };
   }, []);
 
   return (
@@ -38,10 +31,11 @@ const SkillBar: React.FC<{ name: string; level: string; percentage: number; colo
       </div>
       <div className="w-full bg-neutral-200 rounded-full h-2">
         <motion.div
-          className={`${color} h-2 rounded-full`}
+          className="h-2 rounded-full"
+          style={{ backgroundColor: color }}
           initial={{ width: 0 }}
           animate={{ width: isVisible ? `${percentage}%` : 0 }}
-          transition={{ duration: 1, delay: delay }}
+          transition={{ duration: 1, delay }}
         />
       </div>
     </div>
@@ -52,43 +46,19 @@ const SkillsSection: React.FC = () => {
   return (
     <div>
       <h3 className="text-2xl font-heading font-semibold mb-8 text-neutral-800">Skills & Technologies</h3>
-      
+
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-        >
-          <h4 className="text-lg font-heading font-medium mb-6 text-neutral-700">Frontend Development</h4>
-          
+        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <h4 className="text-lg font-heading font-medium mb-6 text-neutral-700">Test Automation</h4>
           {frontendSkills.map((skill, index) => (
-            <SkillBar
-              key={index}
-              name={skill.name}
-              level={skill.level}
-              percentage={skill.percentage}
-              color="bg-primary"
-              delay={index * 0.1}
-            />
+            <SkillBar key={index} name={skill.name} level={skill.level} percentage={skill.percentage} color={theme.primary} delay={index * 0.1} />
           ))}
         </motion.div>
-        
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-        >
+
+        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}>
           <h4 className="text-lg font-heading font-medium mb-6 text-neutral-700">Supporting Skills</h4>
-          
           {supportingSkills.map((skill, index) => (
-            <SkillBar
-              key={index}
-              name={skill.name}
-              level={skill.level}
-              percentage={skill.percentage}
-              color="bg-[#34a853]"
-              delay={index * 0.1}
-            />
+            <SkillBar key={index} name={skill.name} level={skill.level} percentage={skill.percentage} color={theme.skillBarAlt} delay={index * 0.1} />
           ))}
         </motion.div>
       </div>

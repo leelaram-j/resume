@@ -3,7 +3,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
 import Resume from "@/components/sections/Resume";
-import Projects from "@/components/sections/Projects";
+// import Projects from "@/components/sections/Projects";
 import Contact from "@/components/sections/Contact";
 import { personalInfo } from "@/lib/constants";
 
@@ -79,7 +79,7 @@ const Home: React.FC = () => {
       <main className="flex-grow">
         <Hero />
         <Resume />
-        <Projects />
+        {/* <Projects /> */}
         <Contact />
       </main>
       <Footer />
