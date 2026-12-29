@@ -3,7 +3,7 @@ import { ContactInfo, Education, Experience, Project, Skill } from "./types";
 export const personalInfo = {
   name: "Leelaram Jayaraman",
   title: "Lead Software Development Engineer in Test",
-  bio: "Experienced SDET with strong expertise in UI, API, and database automation, test strategy, and end-to-end quality engineering. Skilled in building CI/CD-integrated automation solutions, performance testing, and driving quality initiatives across teams. Growing focus on AI-driven testing and Agentic Quality Engineering.",
+  bio: "Experienced SDET specialising in Agentic Quality Engineering, with expertise in architecting and implementing multi-agent, LLM-powered testing workflows using Model Context Protocol (MCP). Experienced in leveraging AI agents to analyse requirements, generate test cases, develop automation scripts, and identify coverage gaps across UI, API, service-level, and unit testing. Strong foundation in test automation architecture, Java, Playwright, Rest Assured, Python, and CI/CD engineering, with proven experience implementing scalable automation frameworks, Test Pyramid strategies, and end-to-end quality solutions across microservices.",
   profileImage: "/src/assets/profile.jpg",
   resumeLink: "/Leelaram_Jayaram_FlowCV_Resume_2026-12-29.pdf"
 };
