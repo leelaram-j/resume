@@ -5,7 +5,7 @@ export const personalInfo = {
   title: "Lead Software Development Engineer in Test",
   bio: "Experienced SDET with strong expertise in UI, API, and database automation, test strategy, and end-to-end quality engineering. Skilled in building CI/CD-integrated automation solutions, performance testing, and driving quality initiatives across teams. Growing focus on AI-driven testing and Agentic Quality Engineering.",
   profileImage: "/src/assets/profile.jpg",
-  resumeLink: "/src/assets/Leelaram_Jayaram_FlowCV_Resume_2026-12-29.pdf"
+  resumeLink: "/Leelaram_Jayaram_FlowCV_Resume_2026-12-29.pdf"
 };
 
 export const experiences: Experience[] = [
