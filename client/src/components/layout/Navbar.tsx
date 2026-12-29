@@ -3,6 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { personalInfo } from "@/lib/constants";
 import { theme } from "@/lib/theme";
+import { assetUrl } from "@/lib/utils";
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -61,7 +62,7 @@ const Navbar: React.FC = () => {
 
         {/* Resume Download Button (Desktop) */}
         <a
-          href={personalInfo.resumeLink}
+          href={assetUrl(personalInfo.resumeLink)}
           className="hidden md:block text-white py-2 px-4 rounded-md transition-colors shadow-sm"
           style={{ backgroundColor: theme.primary }}
           onMouseEnter={e => (e.currentTarget.style.backgroundColor = theme.primaryHover)}
@@ -81,7 +82,7 @@ const Navbar: React.FC = () => {
           {/* <a href="#projects" className="font-medium py-2 text-neutral-200 hover:text-white transition-colors" onClick={() => setIsOpen(false)}>Projects</a> */}
           <a href="#contact" className="font-medium py-2 text-neutral-200 hover:text-white transition-colors" onClick={() => setIsOpen(false)}>Contact</a>
           <a
-            href={personalInfo.resumeLink}
+            href={assetUrl(personalInfo.resumeLink)}
             className="text-white py-2 px-4 rounded-md transition-colors text-center shadow-sm mt-2"
             style={{ backgroundColor: theme.primary }}
             target="_blank"

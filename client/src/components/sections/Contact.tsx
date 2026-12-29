@@ -9,6 +9,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { contactInfo, personalInfo } from "@/lib/constants";
 import { theme } from "@/lib/theme";
+import { assetUrl } from "@/lib/utils";
 import { motion } from "framer-motion";
 
 const FORMSPREE_URL = "https://formspree.io/f/xyejonpa";
@@ -158,7 +159,7 @@ const Contact: React.FC = () => {
 
             <div className="mt-12">
               <a
-                href={personalInfo.resumeLink}
+                href={assetUrl(personalInfo.resumeLink)}
                 className="inline-flex items-center text-white py-3 px-6 rounded-md transition-colors shadow-sm font-medium"
                 style={{ backgroundColor: theme.primary }}
                 onMouseEnter={e => (e.currentTarget.style.backgroundColor = theme.primaryHover)}

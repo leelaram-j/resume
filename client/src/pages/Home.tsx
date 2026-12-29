@@ -6,6 +6,7 @@ import Resume from "@/components/sections/Resume";
 // import Projects from "@/components/sections/Projects";
 import Contact from "@/components/sections/Contact";
 import { personalInfo } from "@/lib/constants";
+import { assetUrl } from "@/lib/utils";
 
 const Home: React.FC = () => {
   useEffect(() => {
@@ -87,7 +88,7 @@ const Home: React.FC = () => {
       {/* Floating Download Button (Mobile) */}
       <div className="fixed bottom-6 right-6 md:hidden z-40">
         <a 
-          href={personalInfo.resumeLink} 
+          href={assetUrl(personalInfo.resumeLink)} 
           className="bg-primary hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transition-colors flex items-center justify-center"
           target="_blank"
           rel="noopener noreferrer"

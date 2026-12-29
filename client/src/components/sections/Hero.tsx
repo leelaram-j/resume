@@ -2,6 +2,7 @@ import React from "react";
 import { Button } from "@/components/ui/button";
 import { personalInfo } from "@/lib/constants";
 import { theme } from "@/lib/theme";
+import { assetUrl } from "@/lib/utils";
 import { motion } from "framer-motion";
 import profileImage from "@/assets/profile.jpg";
 
